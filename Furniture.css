@@ -1,0 +1,483 @@
+body{
+   overflow-x: hidden;
+}
+.nav {
+   position: relative;
+   top: 8px;
+}
+
+.logo {
+   font-size: 25px;
+   width: auto;
+   color: #3d4246bf;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 500;
+   position: relative;
+   top: -9px;
+   left: 23px;
+
+
+}
+
+.nav>ul {
+   list-style: none;
+   display: inline-flex;
+   flex-wrap: wrap;
+   padding: 5px 2px;
+   /* border: 2px solid black; */
+   position: relative;
+   top: -106px;
+   font-size: 20px;
+   justify-content: space-evenly;
+   width: 90%;
+   padding: 0px;
+   margin-left: 127px;
+}
+
+/* li{
+   padding: 0px 59px;
+   width: auto;
+} */
+.nav>ul>li {
+   padding: 0px 10px;
+}
+
+.nav>ul>li>a {
+   text-decoration: none;
+   color: #3d4246;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 150;
+}
+
+.right {
+   position: relative;
+   right: -17px;
+}
+
+.right1 {
+   position: relative;
+   right: 11px;
+}
+
+.left {
+   position: relative;
+   right: 23px;
+}
+
+.herobanner {
+   margin-top: -115px;
+   /* border: 2px solid black; */
+}
+
+.pg1 {
+   position: relative;
+   top: 456px;
+   left: 239px;
+   color: white;
+   text-decoration: underline;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 150;
+
+}
+
+.pg1:hover {
+   color: #cccfd7;
+   font-weight: normal;
+}
+
+.content {
+   margin-top: -20px;
+}
+
+h2 {
+   position: relative;
+   top: 100px;
+   left: 115px;
+   font-size: 31px;
+
+   color: #3d4246;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 150;
+}
+
+.img1 {
+   float: right;
+}
+
+button {
+   font-size: 18px;
+   position: relative;
+   top: 76px;
+   font-weight: normal;
+   left: 119px;
+   background-color: rgb(246, 246, 246);
+   border: none;
+   padding: 11px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 80;
+
+}
+
+.pg2 {
+   color: #3d4246;
+   font-weight: 300;
+   /* padding-top:418px; */
+   text-align: justify;
+   font-size: 23px;
+   padding: 418px 337px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 400;
+   word-spacing: 3px;
+}
+
+.btn1 {
+   position: relative;
+   top: -410px;
+   align-items: center;
+   left: 580px;
+   padding: 11px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 80;
+   background-color: rgb(246, 246, 246);
+}
+
+.content2 {
+   position: relative;
+   top: -324px;
+   /* border: 2px solid black; */
+   display: flex;
+}
+
+.img2 {
+   margin-left: 30px;
+}
+
+.img-text {
+   /* border: 2px solid black; */
+   padding: 82px;
+   text-align: center;
+}
+
+.head1 {
+   position: relative;
+   top: 43px;
+   left: 19px;
+}
+
+.btn2 {
+   background-color: rgb(246, 246, 246);
+   top: 43px;
+   left: 19px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 80;
+}
+
+#hover:hover {
+   background-color: rgb(242, 235, 235);
+   ;
+}
+
+.content3 {
+   margin-top: -280px;
+   background-image: url('https://www.crofthouse.com/cdn/shop/files/DSC00381_1500x.jpg?v=1717538278');
+   height: 80vh;
+   /* border: 2px solid black; */
+   background-size: cover;
+
+}
+
+span {
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 400;
+   text-align: center;
+   font-size: 45px;
+   color: white;
+   position: relative;
+   top: 101px;
+   left: 120px;
+}
+
+.btn3 {
+   text-decoration: underline;
+   background: transparent;
+   color: white;
+   border: none;
+   position: relative;
+   top: 160px;
+   left: -254px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 80;
+}
+
+.head2 {
+   position: relative;
+   top: 30px;
+   left: 30px;
+}
+
+/* .card{
+ display: inline-flex;
+ border: 2px solid black;
+
+
+}
+.card-img{
+    border: 2px solid black; 
+   margin: 10px;
+   width: 50%;
+
+} */
+.card-container {
+   display: flex;
+   justify-content: space-between;
+   /* or space-evenly depending on desired spacing */
+   align-items: flex-start;
+   /* Adjust vertical alignment */
+   margin-top: 54px;
+}
+
+.card {
+   width: 23%;
+   /* Adjust width to fit in one row */
+   margin: 10px 0;
+   /* Optional: Adjust the space between rows if needed */
+   background-color: rgb(246, 246, 246);
+}
+
+.card-img img {
+   width: 100%;
+   height: auto;
+}
+
+a {
+   position: relative;
+   top: 4px;
+   left: 30px;
+   text-decoration: none;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 80;
+   color: #3d4246;
+
+}
+
+.arrow {
+   position: relative;
+   top: 3px;
+   left: 1px;
+   color: black;
+   font-size: 20px;
+   font-family: 'open sans', arial, sans-serif;
+}
+
+.btn4 {
+
+   background-color: rgb(246, 246, 246);
+   color: rgb(4, 4, 4);
+   border: none;
+   position: relative;
+   top: 38px;
+   left: 474px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 300;
+
+}
+
+.content4 {
+   display: flex;
+   margin-top: 90px;
+
+}
+
+
+.head3 {
+   font-size: 35px;
+   position: relative;
+   top: 40px;
+   left: 108px;
+   font-weight: 350;
+}
+
+.pg3 {
+   position: relative;
+   top: 20px;
+   left: -25px;
+   font-size: 16px;
+   padding: 30px 135px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 200;
+}
+
+.btn5 {
+   position: relative;
+   top: 29px;
+   left: 139px;
+   background-color: rgb(246, 246, 246);
+   font-weight: 100;
+}
+
+.shop-colection {
+   text-decoration: underline;
+   display: flex;
+   font-size: 18px;
+   position: relative;
+   top: 100px;
+   left: 530px;
+   color: #ffffff;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 200;
+}
+
+.card-container2 {
+   margin-top: 40px;
+   margin-left: 3px;
+   background-color: rgb(246, 246, 246);
+   display: flex;
+   justify-content: space-around;
+}
+
+.card2 {
+   padding: 7px;
+   width: 356px;
+}
+
+.pg4 {
+   font-family: 'open sans', arial, sans-serif;
+   font-weight:300;
+}
+
+h3 {
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 200;
+}
+
+H4 {
+   font-family: 'open sans', arial, sans-serif;
+   text-align: center;
+   font-weight: 300;
+   font-size: 20px;
+   margin-top: 51px;
+   margin-bottom: 40px;
+}
+
+.herobanner3 {
+   display: flex;
+   padding: 0px 15px;
+}
+
+.footer {
+   background-color: rgb(246, 246, 246);
+   display: inline-flex;
+   margin: 0px 0px;
+}
+
+.footer-list {
+   position: relative;
+   top: 20px;
+}
+
+.footer>ul {
+   text-decoration: none;
+   list-style: none;
+   width: 171px;
+}
+
+.footer>.footer-info>li {
+   list-style: none;
+}
+
+a.link {
+   font-size: 14px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 200;
+}
+
+.link:hover {
+   text-decoration: underline;
+   color: black;
+}
+
+.footerhead {
+   font-size: 21px;
+   position: relative;
+   top: 20px;
+   left: 106px;
+   height: 40px;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 400;
+}
+
+form {
+   position: relative;
+   top: 100px;
+   right: 126px;
+   height: 40px;
+}
+
+input[type=text] {
+   width: 314px;
+   height: 25px;
+}
+
+input {
+   border: 2px solid #ccc;
+   /* default border color */
+   padding: 8px;
+   /* transition: border-color 0.3s ease; smooth transition */
+}
+
+input::placeholder {
+   font-size: 16px;
+   font-family: 'open sans', arial, sans-serif;
+}
+
+input:hover {
+   border-color: #a5a9ac;
+   /* change to desired border color on hover */
+   outline: #a5a9ac;
+}
+
+.arrow1 {
+   position: relative;
+   top: 0px;
+   left: -40px;
+
+   color: black;
+   font-size: 28px;
+   font-weight: 100px;
+}
+
+.footer-content {
+   max-width: 443px;
+   float: right;
+   position: relative;
+   top: -120px;
+   left: -68px;
+}
+
+.pg5 {
+   font-size: 100;
+   font-family: 'open sans', arial, sans-serif;
+   font-weight: 100;
+}
+
+.logo1 {
+   font-size: 20px;
+   display: flex;
+   gap: 30px;
+}
+#scale:hover{
+   transform: scale(1.1);
+}
+h6{
+   color: #9f9e9e;
+  
+   text-align: center;
+  padding: 21px -1px;
+  font-size: 12px;
+color: #3d4246;
+  width: 100%;
+  height: fit-content;
+  position: relative;
+  top: -220px;
+  font-size: 12px;
+}
